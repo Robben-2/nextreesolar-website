@@ -285,7 +285,7 @@
                     e.preventDefault();
                     var s=document.getElementById('inqStatus'),b=document.getElementById('inqSubmit');
                     b.disabled=true;b.textContent='Sending...';s.className='form-status';s.style.display='none';
-                    fetch('https://formsubmit.co/ajax/service@nextree-power.com',{method:'POST',body:new FormData(f)})
+                    fetch('https://formsubmit.co/ajax/robben@nextree-power.com',{method:'POST',body:new FormData(f)})
                     .then(function(r){return r.json();})
                     .then(function(d){
                         if(d.success==="true"||d.success===true){s.textContent='Thank you! Your inquiry has been sent — we will get back to you within one business day.';s.className='form-status ok';f.reset();}
